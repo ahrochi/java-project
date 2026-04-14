@@ -1,0 +1,10 @@
+www;123;Male;FARIDPUR;DHAKA;4;500
+Name:  | Phone:  | Gender: Female | From: DHAKA | To: DHAKA | Seat: 1 | Fare: 600
+Name: ABC | Phone: 010000 | Gender: Male | From: FARIDPUR | To: JHENAIDAH | Seat: 4 | Fare: 600
+Name: ABC | Phone: 000000 | Gender: Male | From: DHAKA | To: JHENAIDAH | Seat: 5 | Fare: 600
+Name: Atik Hasan Rochi | Phone: 01533171703 | Gender: Male | From: FARIDPUR | To: DHAKA | Seat: 2 | Fare: 600
+Name: Atik | Phone: 0000000 | Gender: Male | From: DHAKA | To: DHAKA | Seat: 3 | Fare: 600
+Name: Atik | Phone: 0000000 | Gender: Male | From: DHAKA | To: FARIDPUR | Seat: 3 | Fare: 600
+Name: Atik | Phone: 0000000 | Gender: Male | From: DHAKA | To: DHAKA | Seat: 3 | Fare: 600
+Name: Atik | Phone: klmjnbhvcg | Gender: Male | From: DHAKA | To: DHAKA | Seat: 3 | Fare: 600
+Name: Atik | Phone: klmjnbhvcg | Gender: Male | From: DHAKA | To: DHAKA | Seat: 40 | Fare: 600
